@@ -18,6 +18,9 @@
       if (num >= 50) {
         goal.innerText = '🎉 목표 달성! (50 이상)';
         goal.style.color = 'red';
+      } else if (num >= 10) {
+        goal.innerText = '👍 좋아요! 10 이상 달성 (조금만 더!)';
+        goal.style.color = 'orange';
       } else {
         goal.innerText = '목표: 50 달성하기';
         goal.style.color = 'inherit';
